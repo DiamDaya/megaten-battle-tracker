@@ -1,0 +1,603 @@
+Agi
+Agilao
+Agidyne
+Maragi
+Maragion
+Maragidyne
+Flame Breath
+
+
+Bufu
+Bufula
+Bufudyne
+Mabufu
+Mabufula
+Mabufudyne
+Frost Breath
+
+
+Zio
+Zionga
+Ziodyne
+Mazio
+Mazionga
+Maziodyne
+Bolt Flare
+
+
+Zan
+Zanma
+Zandyne
+Mazan
+Mazanma
+Mazandyne
+Shock Wave
+
+
+Tera
+Terazi
+Teradyne
+Matera
+Materazi
+Materadyne
+Avalanche
+
+
+Megido
+Megidola
+Megidolaon
+HP Thief
+MP Thief
+
+Last Word
+Death Match
+
+Rage
+Psycho Rage
+Vanity
+Revert
+Marevert
+Hama
+Hamaon
+Mahama
+Mahamaon
+Xanadu
+Mudo
+Mudoon
+Mamudo
+Mamudoon
+Curse
+Blood Curse
+Stone Gaze
+
+Makajam
+Makajamon
+Dream Haze
+Dormina
+Calm Death
+Stun Sphere
+Stun Wave
+Foul Breath
+
+
+Pulinpa
+Tentarafoo
+Sonic Wave
+Marin Karin
+Allure
+
+Celestial Ray
+Cocytus
+
+
+
+Death Flies
+Fire of Sinai
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Body Rush
+Needle Rush
+Poison Dart
+Venom Claw
+Raving Slash
+Death Spray
+Stun Needle
+Mad Rush
+Double Slash
+Hell Thrust
+Hell Fang
+Comatose
+Charm Slash
+Sakura Rage
+Power Wave
+Mind Scream
+Death Blow
+Chi Blast
+Mute Blow
+Skull Cleave
+Demon Rage
+
+Vile Blade
+Venom Fang
+Genocide
+Gate of Hell
+Executioner
+Bloodbath
+Revelation
+Ragnarok
+Counter
+Counterstrike
+High Counter
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Dia
+Diarama
+Diarahan
+Media
+Mediarama
+Mediarahan
+
+
+
+
+
+
+
+
+
+
+Tarunda
+Sukunda
+Rakunda
+Makanda
+Dekunda
+Tarukaja
+Sukukaja
+Rakukaja
+Makakaja
+Dekaja
+
+
+
+Taunt
+Debilitate
+
+Power Charge
+Mind Charge
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Javelin Rain
+Xerox Beat
+Heat Wave
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Void Fire
+Void Ice
+Void Elec
+Void Force
+
+
+Void Death
+
+
+
+Void Poison
+
+Phys Drain
+Fire Drain
+
+
+Force Drain
+Earth Drain
+
+
+
+Elec Repel
+Force Repel
+
+Expel Repel
+Death Repel
+Expel Repel
+Phys Repel
+Magic Repel
+Mute Blow
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vanity
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Counter
+Counterstrike
+High Counter
+Phys Repel
+Magic Repel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Force Resist
+Earth Resist
+Expel Resist
+Death Resist
+Null Charm
+Null Poison
+Null Mute
+Null Panic
+Null Nerve
+Null Attack
+Null Sleep
+Kill Adjust
+AP Divide
+AP Getter
+Devour Mana
+Null Phys
+Mana Walk
+Null Expel
+Null Death
+Null Ailment
+Phys Absorb
+Repel Expel
+Repel Death
+Null Element
+Repel Element
+Human Form

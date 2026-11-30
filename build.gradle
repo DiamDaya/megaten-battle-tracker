@@ -1,0 +1,33 @@
+plugins {
+    id 'java'
+    id 'application'
+    id 'org.openjfx.javafxplugin' version "0.1.0"
+}
+
+group = 'app.megaten'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+application {
+    mainClass.set("app.megaten.Main")
+}
+
+javafx {
+    version = "21.0.6"
+    modules = ["javafx.controls", "javafx.fxml"]
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:6.0.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+    implementation 'io.github.mkpaz:atlantafx-base:2.1.0'
+}
+
+test {
+    useJUnitPlatform()
+}
