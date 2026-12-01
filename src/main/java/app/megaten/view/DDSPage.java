@@ -27,14 +27,14 @@ public class DDSPage {
         this.controller = controller;
         try {
             controller.connect();
+            controller.setGame("DDS");
+            refresh.setOnAction(event -> refresh());
         } catch (Exception e) {
             Alert failureAlert = new Alert(Alert.AlertType.ERROR);
             failureAlert.setTitle("Error");
             failureAlert.setContentText("Couldn't establish a connection with the emulator. Please open the emulator before accessing this page and try again");
             failureAlert.show();
         }
-        controller.setGame("DDS");
-        refresh.setOnAction(event -> refresh());
     }
 
     public void refresh() {
@@ -48,13 +48,11 @@ public class DDSPage {
                         enemiesBox.setSpacing(10.0);
                         for (EnemyData enemy : enemyData) {
                             VBox enemyBox = new VBox();
-                            Label idLabel = new Label("ID: " + enemy.getId());
-                            idLabel.getStyleClass().add("DDS");
                             Label nameLabel = new Label(enemy.getName());
                             nameLabel.getStyleClass().add("DDS");
                             Label hpLabel = new Label("HP: " + enemy.getHP());
                             hpLabel.getStyleClass().add("DDS");
-                            enemyBox.getChildren().addAll(idLabel, nameLabel, hpLabel);
+                            enemyBox.getChildren().addAll(nameLabel, hpLabel);
                             if (controller.getShowSkills()) {
                                 ListView<String> skillList = new ListView<>();
                                 skillList.setPrefSize(150,340);

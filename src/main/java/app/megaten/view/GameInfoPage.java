@@ -7,8 +7,8 @@ import javafx.scene.layout.VBox;
 public class GameInfoPage {
     private Controller controller;
 
-    private CheckBox showMPCheckBox = new CheckBox("Show enemy MP");
-    private CheckBox showSkillsCheckBox = new CheckBox("Show enemy skill list");
+    private CheckBox showMPCheckBox = new CheckBox("Show enemy MP (not available yet)");
+    private CheckBox showSkillsCheckBox = new CheckBox("Show enemy skill list (does not work on boss fights)");
 
     public GameInfoPage(Controller controller) {
         this.controller = controller;

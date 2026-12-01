@@ -63,6 +63,7 @@ public class App extends Application {
         stage.setTitle("MegaTen Battle Tracker");
         stage.setScene(scene);
         scene.getStylesheets().add(getClass().getResource("Style.css").toExternalForm());
+        stage.getIcons().add(new Image(Objects.requireNonNull(getClass().getResourceAsStream("MegaTen.png"))));
         stage.setOnCloseRequest(event -> controller.close());
         stage.show();
     }

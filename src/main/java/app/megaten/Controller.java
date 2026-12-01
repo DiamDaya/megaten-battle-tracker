@@ -134,8 +134,7 @@ public class Controller {
                                     int enemySkillID = ByteBuffer.wrap(enemySkillBytes).order(ByteOrder.LITTLE_ENDIAN).getShort();
                                     if(enemySkillID==0)
                                         break;
-                                    String skillName=String.valueOf(enemySkillID)+" - ";
-                                    skillName += Files.readAllLines(Paths.get(getClass().getResource("/app/megaten/DDS-Skills.txt").toURI())).get(enemySkillID-1);
+                                    String skillName = Files.readAllLines(Paths.get(getClass().getResource("/app/megaten/DDS-Skills.txt").toURI())).get(enemySkillID-1);
                                     skills.add(skillName);
                                 }
                                 enemyData.setSkills(skills);
