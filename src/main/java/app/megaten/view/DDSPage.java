@@ -2,8 +2,6 @@ package app.megaten.view;
 
 import app.megaten.Controller;
 import app.megaten.model.EnemyData;
-import javafx.application.Platform;
-import javafx.concurrent.Task;
 import javafx.geometry.Pos;
 import javafx.scene.control.Alert;
 import javafx.scene.control.Button;
@@ -11,12 +9,8 @@ import javafx.scene.control.Label;
 import javafx.scene.control.ListView;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
-import javafx.scene.text.Font;
 
 import java.util.ArrayList;
-import java.util.concurrent.Executors;
-import java.util.concurrent.ScheduledExecutorService;
-import java.util.concurrent.TimeUnit;
 
 public class DDSPage {
     private Controller controller;
@@ -71,7 +65,7 @@ public class DDSPage {
             }
         }
         else {
-            box.getChildren().add(new Label("If the game is not turned on, do so and then refresh. Otherwise, please is not recognised. Either reopen the application or send a message."));
+            box.getChildren().add(new Label("If the game is not turned on, do so and then refresh. Otherwise, the game is not recognised. Either reopen the application or send a message."));
         }
         box.getChildren().add(refresh);
     }
